@@ -1,0 +1,3249 @@
+{
+ "day": "2026-12-26",
+ "checked": 14980,
+ "count": {
+  "ok": 5081,
+  "geo": 585,
+  "dns": 4,
+  "cut": 5266,
+  "block": 868,
+  "?": 3068,
+  "flaky": 108
+ },
+ "services": [
+  {
+   "n": "Discord",
+   "ru": "дискорд",
+   "sec": "Общение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "discord.com",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "cdn.discordapp.com",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "gateway.discord.gg",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "WhatsApp",
+   "ru": "ватсап",
+   "sec": "Общение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "web.whatsapp.com",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "mmg.whatsapp.net",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Telegram",
+   "ru": "телеграм",
+   "sec": "Общение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "telegram.org",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "web.telegram.org",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "t.me",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "api.telegram.org",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Signal",
+   "ru": "сигнал",
+   "sec": "Общение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "signal.org",
+     "s": "cut",
+     "kb": 21
+    },
+    {
+     "d": "chat.signal.org",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Viber",
+   "ru": "вайбер",
+   "sec": "Общение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.viber.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Zoom",
+   "ru": "зум",
+   "sec": "Общение",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "zoom.us",
+     "s": "ok",
+     "kb": 120
+    }
+   ]
+  },
+  {
+   "n": "Google Meet",
+   "ru": "гугл мит",
+   "sec": "Общение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "meet.google.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Slack",
+   "ru": "слак",
+   "sec": "Работа",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "slack.com",
+     "s": "ok",
+     "kb": 80
+    }
+   ]
+  },
+  {
+   "n": "Instagram",
+   "ru": "инстаграм",
+   "sec": "Соцсети",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.instagram.com",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "scontent.cdninstagram.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Facebook",
+   "ru": "фейсбук",
+   "sec": "Соцсети",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.facebook.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "X (Twitter)",
+   "ru": "твиттер",
+   "sec": "Соцсети",
+   "s": "block",
+   "parts": [
+    {
+     "d": "x.com",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "pbs.twimg.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "TikTok",
+   "ru": "тикток",
+   "sec": "Соцсети",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.tiktok.com",
+     "s": "ok",
+     "kb": 57
+    }
+   ]
+  },
+  {
+   "n": "LinkedIn",
+   "ru": "линкедин",
+   "sec": "Соцсети",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.linkedin.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Pinterest",
+   "ru": "пинтерест",
+   "sec": "Соцсети",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.pinterest.com",
+     "s": "ok",
+     "kb": 161
+    },
+    {
+     "d": "i.pinimg.com",
+     "s": "ok",
+     "kb": 43
+    }
+   ]
+  },
+  {
+   "n": "Reddit",
+   "ru": "реддит",
+   "sec": "Соцсети",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.reddit.com",
+     "s": "ok",
+     "kb": 156
+    },
+    {
+     "d": "i.redd.it",
+     "s": "ok",
+     "kb": 152
+    }
+   ]
+  },
+  {
+   "n": "Tumblr",
+   "ru": "тамблер",
+   "sec": "Соцсети",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.tumblr.com",
+     "s": "ok",
+     "kb": 148
+    }
+   ]
+  },
+  {
+   "n": "Snapchat",
+   "ru": "снапчат",
+   "sec": "Соцсети",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.snapchat.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Quora",
+   "ru": "квора",
+   "sec": "Соцсети",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.quora.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Medium",
+   "ru": "медиум",
+   "sec": "Чтение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "medium.com",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "miro.medium.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Patreon",
+   "ru": "патреон",
+   "sec": "Соцсети",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.patreon.com",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "c10.patreonusercontent.com",
+     "s": "cut",
+     "kb": 16
+    }
+   ]
+  },
+  {
+   "n": "YouTube",
+   "ru": "ютуб",
+   "sec": "Видео",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.youtube.com",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "i.ytimg.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Twitch",
+   "ru": "твич",
+   "sec": "Видео",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.twitch.tv",
+     "s": "ok",
+     "kb": 94
+    },
+    {
+     "d": "static-cdn.jtvnw.net",
+     "s": "ok",
+     "kb": 21
+    }
+   ]
+  },
+  {
+   "n": "Vimeo",
+   "ru": "вимео",
+   "sec": "Видео",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "vimeo.com",
+     "s": "ok",
+     "kb": 155
+    }
+   ]
+  },
+  {
+   "n": "Netflix",
+   "ru": "нетфликс",
+   "sec": "Видео",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "www.netflix.com",
+     "s": "geo",
+     "kb": 12
+    }
+   ]
+  },
+  {
+   "n": "IMDb",
+   "ru": "имдб",
+   "sec": "Видео",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.imdb.com",
+     "s": "ok",
+     "kb": 35
+    }
+   ]
+  },
+  {
+   "n": "Letterboxd",
+   "ru": "летербоксд",
+   "sec": "Видео",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "letterboxd.com",
+     "s": "ok",
+     "kb": 147
+    }
+   ]
+  },
+  {
+   "n": "Crunchyroll",
+   "ru": "кранчиролл",
+   "sec": "Видео",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.crunchyroll.com",
+     "s": "cut",
+     "kb": 20
+    }
+   ]
+  },
+  {
+   "n": "Spotify",
+   "ru": "спотифай",
+   "sec": "Музыка",
+   "s": "half",
+   "parts": [
+    {
+     "d": "open.spotify.com",
+     "s": "ok",
+     "kb": 69
+    },
+    {
+     "d": "i.scdn.co",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "SoundCloud",
+   "ru": "саундклауд",
+   "sec": "Музыка",
+   "s": "block",
+   "parts": [
+    {
+     "d": "soundcloud.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Bandcamp",
+   "ru": "бэндкэмп",
+   "sec": "Музыка",
+   "s": "half",
+   "parts": [
+    {
+     "d": "bandcamp.com",
+     "s": "ok",
+     "kb": 37
+    },
+    {
+     "d": "f4.bcbits.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Beatport",
+   "ru": "битпорт",
+   "sec": "Музыка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.beatport.com",
+     "s": "ok",
+     "kb": 154
+    }
+   ]
+  },
+  {
+   "n": "Splice",
+   "ru": "сплайс",
+   "sec": "Музыка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "splice.com",
+     "s": "ok",
+     "kb": 101
+    }
+   ]
+  },
+  {
+   "n": "Genius",
+   "ru": "гениус",
+   "sec": "Музыка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "genius.com",
+     "s": "ok",
+     "kb": 80
+    }
+   ]
+  },
+  {
+   "n": "Last.fm",
+   "ru": "ласт фм",
+   "sec": "Музыка",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "www.last.fm",
+     "s": "geo",
+     "kb": 8
+    }
+   ]
+  },
+  {
+   "n": "Discogs",
+   "ru": "дискогс",
+   "sec": "Музыка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.discogs.com",
+     "s": "ok",
+     "kb": 149
+    }
+   ]
+  },
+  {
+   "n": "MuseScore",
+   "ru": "мьюзскор",
+   "sec": "Музыка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "musescore.com",
+     "s": "ok",
+     "kb": 154
+    }
+   ]
+  },
+  {
+   "n": "Steam",
+   "ru": "стим",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "store.steampowered.com",
+     "s": "ok",
+     "kb": 159
+    },
+    {
+     "d": "steamcommunity.com",
+     "s": "ok",
+     "kb": 69
+    }
+   ]
+  },
+  {
+   "n": "Epic Games",
+   "ru": "эпик геймс",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "store.epicgames.com",
+     "s": "ok",
+     "kb": 149
+    },
+    {
+     "d": "www.epicgames.com",
+     "s": "ok",
+     "kb": 147
+    }
+   ]
+  },
+  {
+   "n": "Roblox",
+   "ru": "роблокс",
+   "sec": "Игры",
+   "s": "half",
+   "parts": [
+    {
+     "d": "www.roblox.com",
+     "s": "ok",
+     "kb": 81
+    },
+    {
+     "d": "tr.rbxcdn.com",
+     "s": "dns",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "EA",
+   "ru": "ея",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.ea.com",
+     "s": "ok",
+     "kb": 103
+    }
+   ]
+  },
+  {
+   "n": "Battle.net",
+   "ru": "батлнет",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "battle.net",
+     "s": "ok",
+     "kb": 73
+    },
+    {
+     "d": "us.battle.net",
+     "s": "ok",
+     "kb": 72
+    }
+   ]
+  },
+  {
+   "n": "Riot Games",
+   "ru": "риот",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.riotgames.com",
+     "s": "ok",
+     "kb": 90
+    }
+   ]
+  },
+  {
+   "n": "Faceit",
+   "ru": "фейсит",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.faceit.com",
+     "s": "ok",
+     "kb": 149
+    }
+   ]
+  },
+  {
+   "n": "GOG",
+   "ru": "гог",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.gog.com",
+     "s": "ok",
+     "kb": 154
+    }
+   ]
+  },
+  {
+   "n": "itch.io",
+   "ru": "итч",
+   "sec": "Игры",
+   "s": "block",
+   "parts": [
+    {
+     "d": "itch.io",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "img.itch.zone",
+     "s": "cut",
+     "kb": 11
+    }
+   ]
+  },
+  {
+   "n": "Modrinth",
+   "ru": "модринт",
+   "sec": "Игры",
+   "s": "block",
+   "parts": [
+    {
+     "d": "modrinth.com",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "cdn.modrinth.com",
+     "s": "ok",
+     "kb": 25
+    }
+   ]
+  },
+  {
+   "n": "CurseForge",
+   "ru": "курсфордж",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.curseforge.com",
+     "s": "ok",
+     "kb": 149
+    },
+    {
+     "d": "mediafilez.forgecdn.net",
+     "s": "ok",
+     "kb": 76
+    }
+   ]
+  },
+  {
+   "n": "Nexus Mods",
+   "ru": "нексус модс",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.nexusmods.com",
+     "s": "ok",
+     "kb": 147
+    },
+    {
+     "d": "staticdelivery.nexusmods.com",
+     "s": "ok",
+     "kb": 20
+    }
+   ]
+  },
+  {
+   "n": "Minecraft",
+   "ru": "майнкрафт",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.minecraft.net",
+     "s": "ok",
+     "kb": 78
+    },
+    {
+     "d": "session.minecraft.net",
+     "s": "ok",
+     "kb": 14
+    }
+   ]
+  },
+  {
+   "n": "PlayStation",
+   "ru": "плейстейшен",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "store.playstation.com",
+     "s": "ok",
+     "kb": 70
+    }
+   ]
+  },
+  {
+   "n": "Xbox",
+   "ru": "иксбокс",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.xbox.com",
+     "s": "ok",
+     "kb": 107
+    }
+   ]
+  },
+  {
+   "n": "Nintendo",
+   "ru": "нинтендо",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.nintendo.com",
+     "s": "ok",
+     "kb": 39
+    }
+   ]
+  },
+  {
+   "n": "Unity",
+   "ru": "юнити",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "unity.com",
+     "s": "ok",
+     "kb": 159
+    },
+    {
+     "d": "packages.unity.com",
+     "s": "ok",
+     "kb": 10
+    }
+   ]
+  },
+  {
+   "n": "Unreal Engine",
+   "ru": "анрил",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.unrealengine.com",
+     "s": "ok",
+     "kb": 34
+    }
+   ]
+  },
+  {
+   "n": "Chess.com",
+   "ru": "чесс ком",
+   "sec": "Игры",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.chess.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Lichess",
+   "ru": "личесс",
+   "sec": "Игры",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "lichess.org",
+     "s": "ok",
+     "kb": 69
+    }
+   ]
+  },
+  {
+   "n": "BoardGameGeek",
+   "ru": "бгг",
+   "sec": "Настолки",
+   "s": "half",
+   "parts": [
+    {
+     "d": "boardgamegeek.com",
+     "s": "ok",
+     "kb": 151
+    },
+    {
+     "d": "cf.geekdo-images.com",
+     "s": "cut",
+     "kb": 9
+    }
+   ]
+  },
+  {
+   "n": "Roll20",
+   "ru": "ролл20",
+   "sec": "Настолки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "roll20.net",
+     "s": "ok",
+     "kb": 69
+    }
+   ]
+  },
+  {
+   "n": "Foundry VTT",
+   "ru": "фаундри",
+   "sec": "Настолки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "foundryvtt.com",
+     "s": "ok",
+     "kb": 71
+    }
+   ]
+  },
+  {
+   "n": "D&D Beyond",
+   "ru": "днд бейонд",
+   "sec": "Настолки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.dndbeyond.com",
+     "s": "ok",
+     "kb": 168
+    }
+   ]
+  },
+  {
+   "n": "Scryfall",
+   "ru": "скрайфол",
+   "sec": "Настолки",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "scryfall.com",
+     "s": "cut",
+     "kb": 24
+    },
+    {
+     "d": "cards.scryfall.io",
+     "s": "cut",
+     "kb": 27
+    }
+   ]
+  },
+  {
+   "n": "EDHREC",
+   "ru": "эдхрек",
+   "sec": "Настолки",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "edhrec.com",
+     "s": "cut",
+     "kb": 26
+    }
+   ]
+  },
+  {
+   "n": "Deckbox",
+   "ru": "декбокс",
+   "sec": "Настолки",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "deckbox.org",
+     "s": "cut",
+     "kb": 18
+    }
+   ]
+  },
+  {
+   "n": "Moxfield",
+   "ru": "моксфилд",
+   "sec": "Настолки",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.moxfield.com",
+     "s": "cut",
+     "kb": 8
+    }
+   ]
+  },
+  {
+   "n": "Cardmarket",
+   "ru": "кардмаркет",
+   "sec": "Настолки",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.cardmarket.com",
+     "s": "cut",
+     "kb": 30
+    }
+   ]
+  },
+  {
+   "n": "GitHub",
+   "ru": "гитхаб",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "github.com",
+     "s": "ok",
+     "kb": 100
+    },
+    {
+     "d": "raw.githubusercontent.com",
+     "s": "ok",
+     "kb": 100
+    },
+    {
+     "d": "objects.githubusercontent.com",
+     "s": "ok",
+     "kb": 7
+    },
+    {
+     "d": "codeload.github.com",
+     "s": "ok",
+     "kb": 100
+    }
+   ]
+  },
+  {
+   "n": "GitHub Pages",
+   "ru": "гитхаб пейджес",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "pages.github.com",
+     "s": "ok",
+     "kb": 41
+    }
+   ]
+  },
+  {
+   "n": "GitLab",
+   "ru": "гитлаб",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "gitlab.com",
+     "s": "ok",
+     "kb": 110
+    }
+   ]
+  },
+  {
+   "n": "Bitbucket",
+   "ru": "битбакет",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "bitbucket.org",
+     "s": "ok",
+     "kb": 165
+    }
+   ]
+  },
+  {
+   "n": "Stack Overflow",
+   "ru": "стэк оверфлоу",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "stackoverflow.com",
+     "s": "ok",
+     "kb": 146
+    }
+   ]
+  },
+  {
+   "n": "Docker Hub",
+   "ru": "докер хаб",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "hub.docker.com",
+     "s": "ok",
+     "kb": 146
+    },
+    {
+     "d": "registry-1.docker.io",
+     "s": "ok",
+     "kb": 12
+    },
+    {
+     "d": "production.cloudflare.docker.com",
+     "s": "ok",
+     "kb": 12
+    }
+   ]
+  },
+  {
+   "n": "npm",
+   "ru": "нпм",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.npmjs.com",
+     "s": "ok",
+     "kb": 147
+    },
+    {
+     "d": "registry.npmjs.org",
+     "s": "ok",
+     "kb": 23
+    }
+   ]
+  },
+  {
+   "n": "PyPI",
+   "ru": "пайпи",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "pypi.org",
+     "s": "ok",
+     "kb": 71
+    },
+    {
+     "d": "files.pythonhosted.org",
+     "s": "ok",
+     "kb": 9
+    }
+   ]
+  },
+  {
+   "n": "Hugging Face",
+   "ru": "хаггинг фейс",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "huggingface.co",
+     "s": "ok",
+     "kb": 188
+    }
+   ]
+  },
+  {
+   "n": "Kaggle",
+   "ru": "кагл",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.kaggle.com",
+     "s": "ok",
+     "kb": 57
+    }
+   ]
+  },
+  {
+   "n": "crates.io",
+   "ru": "крейтс",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "crates.io",
+     "s": "ok",
+     "kb": 55
+    },
+    {
+     "d": "static.crates.io",
+     "s": "ok",
+     "kb": 19
+    }
+   ]
+  },
+  {
+   "n": "Go",
+   "ru": "го",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "proxy.golang.org",
+     "s": "ok",
+     "kb": 74
+    },
+    {
+     "d": "go.dev",
+     "s": "ok",
+     "kb": 70
+    }
+   ]
+  },
+  {
+   "n": "Maven Central",
+   "ru": "мавен",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "repo1.maven.org",
+     "s": "ok",
+     "kb": 19
+    }
+   ]
+  },
+  {
+   "n": "RubyGems",
+   "ru": "рубиджемс",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "rubygems.org",
+     "s": "ok",
+     "kb": 90
+    }
+   ]
+  },
+  {
+   "n": "NuGet",
+   "ru": "нагет",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.nuget.org",
+     "s": "ok",
+     "kb": 81
+    },
+    {
+     "d": "api.nuget.org",
+     "s": "ok",
+     "kb": 23
+    }
+   ]
+  },
+  {
+   "n": "Packagist",
+   "ru": "пакагист",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "packagist.org",
+     "s": "ok",
+     "kb": 71
+    }
+   ]
+  },
+  {
+   "n": "Terraform",
+   "ru": "терраформ",
+   "sec": "Разработка",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "registry.terraform.io",
+     "s": "geo",
+     "kb": 60
+    },
+    {
+     "d": "releases.hashicorp.com",
+     "s": "geo",
+     "kb": 60
+    }
+   ]
+  },
+  {
+   "n": "JetBrains",
+   "ru": "джетбрейнс",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.jetbrains.com",
+     "s": "ok",
+     "kb": 75
+    },
+    {
+     "d": "plugins.jetbrains.com",
+     "s": "ok",
+     "kb": 76
+    },
+    {
+     "d": "download.jetbrains.com",
+     "s": "ok",
+     "kb": 70
+    }
+   ]
+  },
+  {
+   "n": "VS Code",
+   "ru": "вс код",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "code.visualstudio.com",
+     "s": "ok",
+     "kb": 137
+    },
+    {
+     "d": "marketplace.visualstudio.com",
+     "s": "ok",
+     "kb": 76
+    }
+   ]
+  },
+  {
+   "n": "Android Developers",
+   "ru": "андроид студио",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "developer.android.com",
+     "s": "ok",
+     "kb": 35
+    },
+    {
+     "d": "dl.google.com",
+     "s": "ok",
+     "kb": 79
+    }
+   ]
+  },
+  {
+   "n": "Flutter",
+   "ru": "флаттер",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "flutter.dev",
+     "s": "ok",
+     "kb": 72
+    },
+    {
+     "d": "pub.dev",
+     "s": "ok",
+     "kb": 70
+    }
+   ]
+  },
+  {
+   "n": "Homebrew",
+   "ru": "хоумбрю",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "brew.sh",
+     "s": "ok",
+     "kb": 74
+    },
+    {
+     "d": "formulae.brew.sh",
+     "s": "ok",
+     "kb": 56
+    }
+   ]
+  },
+  {
+   "n": "Cloudflare",
+   "ru": "клаудфлер",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.cloudflare.com",
+     "s": "ok",
+     "kb": 151
+    },
+    {
+     "d": "dash.cloudflare.com",
+     "s": "ok",
+     "kb": 131
+    }
+   ]
+  },
+  {
+   "n": "Vercel",
+   "ru": "верцел",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "vercel.com",
+     "s": "ok",
+     "kb": 92
+    }
+   ]
+  },
+  {
+   "n": "Netlify",
+   "ru": "нетлифай",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.netlify.com",
+     "s": "ok",
+     "kb": 91
+    },
+    {
+     "d": "app.netlify.com",
+     "s": "ok",
+     "kb": 72
+    }
+   ]
+  },
+  {
+   "n": "Heroku",
+   "ru": "хероку",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.heroku.com",
+     "s": "ok",
+     "kb": 112
+    }
+   ]
+  },
+  {
+   "n": "Supabase",
+   "ru": "супабейс",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "supabase.com",
+     "s": "ok",
+     "kb": 83
+    }
+   ]
+  },
+  {
+   "n": "Postman",
+   "ru": "постман",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.postman.com",
+     "s": "ok",
+     "kb": 84
+    }
+   ]
+  },
+  {
+   "n": "Sentry",
+   "ru": "сентри",
+   "sec": "Разработка",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "sentry.io",
+     "s": "geo",
+     "kb": 10
+    }
+   ]
+  },
+  {
+   "n": "Arduino",
+   "ru": "ардуино",
+   "sec": "Разработка",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "www.arduino.cc",
+     "s": "geo",
+     "kb": 36
+    },
+    {
+     "d": "downloads.arduino.cc",
+     "s": "geo",
+     "kb": 35
+    }
+   ]
+  },
+  {
+   "n": "ESPHome",
+   "ru": "есп хоум",
+   "sec": "Разработка",
+   "s": "block",
+   "parts": [
+    {
+     "d": "esphome.io",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Home Assistant",
+   "ru": "хоум ассистант",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.home-assistant.io",
+     "s": "ok",
+     "kb": 76
+    }
+   ]
+  },
+  {
+   "n": "Nabu Casa",
+   "ru": "набу каса",
+   "sec": "Разработка",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.nabucasa.com",
+     "s": "cut",
+     "kb": 20
+    }
+   ]
+  },
+  {
+   "n": "Raspberry Pi",
+   "ru": "распберри",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.raspberrypi.com",
+     "s": "ok",
+     "kb": 149
+    }
+   ]
+  },
+  {
+   "n": "OpenWrt",
+   "ru": "опенврт",
+   "sec": "Разработка",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "openwrt.org",
+     "s": "ok",
+     "kb": 64
+    },
+    {
+     "d": "downloads.openwrt.org",
+     "s": "ok",
+     "kb": 60
+    }
+   ]
+  },
+  {
+   "n": "Figma",
+   "ru": "фигма",
+   "sec": "Дизайн",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.figma.com",
+     "s": "ok",
+     "kb": 169
+    },
+    {
+     "d": "api.figma.com",
+     "s": "ok",
+     "kb": 87
+    }
+   ]
+  },
+  {
+   "n": "Framer",
+   "ru": "фреймер",
+   "sec": "Дизайн",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.framer.com",
+     "s": "cut",
+     "kb": 28
+    },
+    {
+     "d": "framerusercontent.com",
+     "s": "cut",
+     "kb": 27
+    }
+   ]
+  },
+  {
+   "n": "Webflow",
+   "ru": "вебфлоу",
+   "sec": "Дизайн",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "webflow.com",
+     "s": "ok",
+     "kb": 135
+    },
+    {
+     "d": "assets.website-files.com",
+     "s": "ok",
+     "kb": 14
+    }
+   ]
+  },
+  {
+   "n": "Tilda",
+   "ru": "тильда",
+   "sec": "Дизайн",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "tilda.cc",
+     "s": "ok",
+     "kb": 125
+    },
+    {
+     "d": "static.tildacdn.com",
+     "s": "ok",
+     "kb": 14
+    }
+   ]
+  },
+  {
+   "n": "Wix",
+   "ru": "викс",
+   "sec": "Дизайн",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.wix.com",
+     "s": "ok",
+     "kb": 150
+    },
+    {
+     "d": "static.wixstatic.com",
+     "s": "ok",
+     "kb": 14
+    }
+   ]
+  },
+  {
+   "n": "Canva",
+   "ru": "канва",
+   "sec": "Дизайн",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.canva.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Miro",
+   "ru": "миро",
+   "sec": "Работа",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "miro.com",
+     "s": "geo",
+     "kb": 29
+    }
+   ]
+  },
+  {
+   "n": "Notion",
+   "ru": "ноушен",
+   "sec": "Работа",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.notion.so",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "www.notion.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Trello",
+   "ru": "трелло",
+   "sec": "Работа",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "trello.com",
+     "s": "ok",
+     "kb": 113
+    }
+   ]
+  },
+  {
+   "n": "Atlassian",
+   "ru": "атлассиан",
+   "sec": "Работа",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.atlassian.com",
+     "s": "ok",
+     "kb": 159
+    }
+   ]
+  },
+  {
+   "n": "Airtable",
+   "ru": "эйртейбл",
+   "sec": "Работа",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.airtable.com",
+     "s": "ok",
+     "kb": 78
+    }
+   ]
+  },
+  {
+   "n": "ClickUp",
+   "ru": "кликап",
+   "sec": "Работа",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "clickup.com",
+     "s": "cut",
+     "kb": 11
+    }
+   ]
+  },
+  {
+   "n": "Dropbox",
+   "ru": "дропбокс",
+   "sec": "Работа",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.dropbox.com",
+     "s": "ok",
+     "kb": 152
+    }
+   ]
+  },
+  {
+   "n": "WeTransfer",
+   "ru": "витрансфер",
+   "sec": "Работа",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "wetransfer.com",
+     "s": "geo",
+     "kb": 15
+    }
+   ]
+  },
+  {
+   "n": "Behance",
+   "ru": "беханс",
+   "sec": "Дизайн",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.behance.net",
+     "s": "ok",
+     "kb": 7
+    },
+    {
+     "d": "mir-s3-cdn-cf.behance.net",
+     "s": "ok",
+     "kb": 16
+    }
+   ]
+  },
+  {
+   "n": "Dribbble",
+   "ru": "дрибл",
+   "sec": "Дизайн",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "dribbble.com",
+     "s": "ok",
+     "kb": 28
+    },
+    {
+     "d": "cdn.dribbble.com",
+     "s": "ok",
+     "kb": 108
+    }
+   ]
+  },
+  {
+   "n": "ArtStation",
+   "ru": "артстейшен",
+   "sec": "Дизайн",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.artstation.com",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "cdna.artstation.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "DeviantArt",
+   "ru": "девиантарт",
+   "sec": "Дизайн",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.deviantart.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Freepik",
+   "ru": "фрипик",
+   "sec": "Дизайн",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "www.freepik.com",
+     "s": "geo",
+     "kb": 34
+    },
+    {
+     "d": "img.freepik.com",
+     "s": "ok",
+     "kb": 10
+    }
+   ]
+  },
+  {
+   "n": "Shutterstock",
+   "ru": "шаттерсток",
+   "sec": "Дизайн",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.shutterstock.com",
+     "s": "ok",
+     "kb": 42
+    }
+   ]
+  },
+  {
+   "n": "Unsplash",
+   "ru": "ансплэш",
+   "sec": "Дизайн",
+   "s": "block",
+   "parts": [
+    {
+     "d": "unsplash.com",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "images.unsplash.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Envato",
+   "ru": "энвато",
+   "sec": "Дизайн",
+   "s": "block",
+   "parts": [
+    {
+     "d": "elements.envato.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Adobe",
+   "ru": "адоб",
+   "sec": "Дизайн",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.adobe.com",
+     "s": "ok",
+     "kb": 73
+    },
+    {
+     "d": "helpx.adobe.com",
+     "s": "ok",
+     "kb": 78
+    }
+   ]
+  },
+  {
+   "n": "Google Fonts",
+   "ru": "гугл шрифты",
+   "sec": "Дизайн",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "fonts.google.com",
+     "s": "ok",
+     "kb": 111
+    },
+    {
+     "d": "fonts.gstatic.com",
+     "s": "ok",
+     "kb": 32
+    }
+   ]
+  },
+  {
+   "n": "SketchUp 3D Warehouse",
+   "ru": "скетчап",
+   "sec": "Дизайн",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "3dwarehouse.sketchup.com",
+     "s": "geo",
+     "kb": 17
+    },
+    {
+     "d": "extensions.sketchup.com",
+     "s": "geo",
+     "kb": 17
+    }
+   ]
+  },
+  {
+   "n": "Autodesk",
+   "ru": "автодеск",
+   "sec": "Дизайн",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "www.autodesk.com",
+     "s": "geo",
+     "kb": 7
+    }
+   ]
+  },
+  {
+   "n": "Blender",
+   "ru": "блендер",
+   "sec": "Дизайн",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.blender.org",
+     "s": "ok",
+     "kb": 147
+    },
+    {
+     "d": "extensions.blender.org",
+     "s": "ok",
+     "kb": 76
+    }
+   ]
+  },
+  {
+   "n": "Sketchfab",
+   "ru": "скетчфаб",
+   "sec": "Дизайн",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "sketchfab.com",
+     "s": "ok",
+     "kb": 52
+    }
+   ]
+  },
+  {
+   "n": "Printables",
+   "ru": "принтаблс",
+   "sec": "3D-печать",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.printables.com",
+     "s": "ok",
+     "kb": 146
+    },
+    {
+     "d": "media.printables.com",
+     "s": "ok",
+     "kb": 14
+    }
+   ]
+  },
+  {
+   "n": "MakerWorld",
+   "ru": "мейкерворлд",
+   "sec": "3D-печать",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "makerworld.com",
+     "s": "ok",
+     "kb": 149
+    }
+   ]
+  },
+  {
+   "n": "Thingiverse",
+   "ru": "тингиверс",
+   "sec": "3D-печать",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.thingiverse.com",
+     "s": "ok",
+     "kb": 53
+    },
+    {
+     "d": "cdn.thingiverse.com",
+     "s": "ok",
+     "kb": 73
+    }
+   ]
+  },
+  {
+   "n": "Thangs",
+   "ru": "тангс",
+   "sec": "3D-печать",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "thangs.com",
+     "s": "cut",
+     "kb": 29
+    }
+   ]
+  },
+  {
+   "n": "Prusa",
+   "ru": "пруса",
+   "sec": "3D-печать",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.prusa3d.com",
+     "s": "cut",
+     "kb": 26
+    },
+    {
+     "d": "forum.prusa3d.com",
+     "s": "cut",
+     "kb": 7
+    }
+   ]
+  },
+  {
+   "n": "LightBurn",
+   "ru": "лайтбёрн",
+   "sec": "3D-печать",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "lightburnsoftware.com",
+     "s": "cut",
+     "kb": 29
+    }
+   ]
+  },
+  {
+   "n": "Vectric",
+   "ru": "вектрик",
+   "sec": "3D-печать",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.vectric.com",
+     "s": "cut",
+     "kb": 24
+    }
+   ]
+  },
+  {
+   "n": "Coursera",
+   "ru": "курсера",
+   "sec": "Учёба",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.coursera.org",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Udemy",
+   "ru": "юдеми",
+   "sec": "Учёба",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.udemy.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "edX",
+   "ru": "эдкс",
+   "sec": "Учёба",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "www.edx.org",
+     "s": "geo",
+     "kb": 18
+    }
+   ]
+  },
+  {
+   "n": "Khan Academy",
+   "ru": "кхан",
+   "sec": "Учёба",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.khanacademy.org",
+     "s": "ok",
+     "kb": 100
+    }
+   ]
+  },
+  {
+   "n": "Duolingo",
+   "ru": "дуолинго",
+   "sec": "Учёба",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.duolingo.com",
+     "s": "ok",
+     "kb": 60
+    }
+   ]
+  },
+  {
+   "n": "Quizlet",
+   "ru": "квизлет",
+   "sec": "Учёба",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "quizlet.com",
+     "s": "ok",
+     "kb": 148
+    }
+   ]
+  },
+  {
+   "n": "italki",
+   "ru": "италки",
+   "sec": "Учёба",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.italki.com",
+     "s": "ok",
+     "kb": 71
+    }
+   ]
+  },
+  {
+   "n": "Overleaf",
+   "ru": "оверлиф",
+   "sec": "Учёба",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.overleaf.com",
+     "s": "ok",
+     "kb": 76
+    }
+   ]
+  },
+  {
+   "n": "arXiv",
+   "ru": "архив",
+   "sec": "Учёба",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "arxiv.org",
+     "s": "ok",
+     "kb": 82
+    }
+   ]
+  },
+  {
+   "n": "ResearchGate",
+   "ru": "рисёрчгейт",
+   "sec": "Учёба",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.researchgate.net",
+     "s": "ok",
+     "kb": 151
+    }
+   ]
+  },
+  {
+   "n": "ScienceDirect",
+   "ru": "сайенс дайрект",
+   "sec": "Учёба",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.sciencedirect.com",
+     "s": "ok",
+     "kb": 147
+    }
+   ]
+  },
+  {
+   "n": "Springer",
+   "ru": "шпрингер",
+   "sec": "Учёба",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "link.springer.com",
+     "s": "ok",
+     "kb": 70
+    }
+   ]
+  },
+  {
+   "n": "JSTOR",
+   "ru": "джейстор",
+   "sec": "Учёба",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.jstor.org",
+     "s": "ok",
+     "kb": 72
+    }
+   ]
+  },
+  {
+   "n": "Google Scholar",
+   "ru": "гугл академия",
+   "sec": "Учёба",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "scholar.google.com",
+     "s": "ok",
+     "kb": 96
+    }
+   ]
+  },
+  {
+   "n": "Internet Archive",
+   "ru": "веб архив",
+   "sec": "Чтение",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "archive.org",
+     "s": "ok",
+     "kb": 74
+    },
+    {
+     "d": "web.archive.org",
+     "s": "ok",
+     "kb": 84
+    }
+   ]
+  },
+  {
+   "n": "Wikipedia",
+   "ru": "википедия",
+   "sec": "Чтение",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "ru.wikipedia.org",
+     "s": "ok",
+     "kb": 98
+    },
+    {
+     "d": "upload.wikimedia.org",
+     "s": "ok",
+     "kb": 70
+    }
+   ]
+  },
+  {
+   "n": "AO3",
+   "ru": "ао3",
+   "sec": "Чтение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "archiveofourown.org",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Wattpad",
+   "ru": "ваттпад",
+   "sec": "Чтение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.wattpad.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Фикбук",
+   "ru": "фикбук",
+   "sec": "Чтение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "ficbook.net",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "FanFiction.net",
+   "ru": "фанфикшен",
+   "sec": "Чтение",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.fanfiction.net",
+     "s": "cut",
+     "kb": 29
+    }
+   ]
+  },
+  {
+   "n": "Goodreads",
+   "ru": "гудридс",
+   "sec": "Чтение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.goodreads.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "MangaDex",
+   "ru": "мангадекс",
+   "sec": "Чтение",
+   "s": "block",
+   "parts": [
+    {
+     "d": "mangadex.org",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "DeepL",
+   "ru": "дипл",
+   "sec": "Работа",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "www.deepl.com",
+     "s": "geo",
+     "kb": 20
+    }
+   ]
+  },
+  {
+   "n": "Grammarly",
+   "ru": "граммарли",
+   "sec": "Работа",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.grammarly.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Reverso",
+   "ru": "реверсо",
+   "sec": "Работа",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.reverso.net",
+     "s": "ok",
+     "kb": 77
+    }
+   ]
+  },
+  {
+   "n": "Strava",
+   "ru": "страва",
+   "sec": "Спорт",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "www.strava.com",
+     "s": "geo",
+     "kb": 27
+    }
+   ]
+  },
+  {
+   "n": "Garmin Connect",
+   "ru": "гармин",
+   "sec": "Спорт",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "connect.garmin.com",
+     "s": "ok",
+     "kb": 69
+    }
+   ]
+  },
+  {
+   "n": "Komoot",
+   "ru": "комут",
+   "sec": "Спорт",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.komoot.com",
+     "s": "ok",
+     "kb": 126
+    }
+   ]
+  },
+  {
+   "n": "Zwift",
+   "ru": "звифт",
+   "sec": "Спорт",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.zwift.com",
+     "s": "ok",
+     "kb": 101
+    }
+   ]
+  },
+  {
+   "n": "MyFitnessPal",
+   "ru": "майфитнеспал",
+   "sec": "Спорт",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.myfitnesspal.com",
+     "s": "ok",
+     "kb": 156
+    }
+   ]
+  },
+  {
+   "n": "theCrag",
+   "ru": "крэг",
+   "sec": "Спорт",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.thecrag.com",
+     "s": "cut",
+     "kb": 28
+    }
+   ]
+  },
+  {
+   "n": "Ravelry",
+   "ru": "равелри",
+   "sec": "Рукоделие",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.ravelry.com",
+     "s": "ok",
+     "kb": 74
+    }
+   ]
+  },
+  {
+   "n": "DROPS Design",
+   "ru": "дропс",
+   "sec": "Рукоделие",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.garnstudio.com",
+     "s": "cut",
+     "kb": 29
+    }
+   ]
+  },
+  {
+   "n": "Etsy",
+   "ru": "этси",
+   "sec": "Покупки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.etsy.com",
+     "s": "ok",
+     "kb": 30
+    },
+    {
+     "d": "i.etsystatic.com",
+     "s": "flaky",
+     "kb": 31
+    }
+   ]
+  },
+  {
+   "n": "eBay",
+   "ru": "ебей",
+   "sec": "Покупки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.ebay.com",
+     "s": "ok",
+     "kb": 70
+    },
+    {
+     "d": "i.ebayimg.com",
+     "s": "ok",
+     "kb": 23
+    }
+   ]
+  },
+  {
+   "n": "Amazon",
+   "ru": "амазон",
+   "sec": "Покупки",
+   "s": "flaky",
+   "parts": [
+    {
+     "d": "www.amazon.com",
+     "s": "flaky",
+     "kb": 79
+    },
+    {
+     "d": "m.media-amazon.com",
+     "s": "ok",
+     "kb": 17
+    }
+   ]
+  },
+  {
+   "n": "iHerb",
+   "ru": "айхерб",
+   "sec": "Покупки",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.iherb.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "AliExpress",
+   "ru": "алиэкспресс",
+   "sec": "Покупки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.aliexpress.com",
+     "s": "ok",
+     "kb": 30
+    }
+   ]
+  },
+  {
+   "n": "BrickLink",
+   "ru": "бриклинк",
+   "sec": "Рукоделие",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "www.bricklink.com",
+     "s": "geo",
+     "kb": 9
+    }
+   ]
+  },
+  {
+   "n": "PawPeds",
+   "ru": "павпедс",
+   "sec": "Животные",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.pawpeds.com",
+     "s": "cut",
+     "kb": 12
+    }
+   ]
+  },
+  {
+   "n": "AllBreedPedigree",
+   "ru": "олбрид",
+   "sec": "Животные",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.allbreedpedigree.com",
+     "s": "cut",
+     "kb": 29
+    }
+   ]
+  },
+  {
+   "n": "FamilySearch",
+   "ru": "фэмили сёрч",
+   "sec": "Родословная",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.familysearch.org",
+     "s": "ok",
+     "kb": 81
+    }
+   ]
+  },
+  {
+   "n": "MyHeritage",
+   "ru": "май херитейдж",
+   "sec": "Родословная",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "www.myheritage.com",
+     "s": "geo",
+     "kb": 10
+    }
+   ]
+  },
+  {
+   "n": "Geni",
+   "ru": "джени",
+   "sec": "Родословная",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "www.geni.com",
+     "s": "geo",
+     "kb": 10
+    }
+   ]
+  },
+  {
+   "n": "GEDmatch",
+   "ru": "гедматч",
+   "sec": "Родословная",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.gedmatch.com",
+     "s": "cut",
+     "kb": 28
+    }
+   ]
+  },
+  {
+   "n": "Flickr",
+   "ru": "фликр",
+   "sec": "Фото",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.flickr.com",
+     "s": "ok",
+     "kb": 75
+    },
+    {
+     "d": "live.staticflickr.com",
+     "s": "ok",
+     "kb": 30
+    }
+   ]
+  },
+  {
+   "n": "500px",
+   "ru": "500 пикселей",
+   "sec": "Фото",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "500px.com",
+     "s": "ok",
+     "kb": 86
+    }
+   ]
+  },
+  {
+   "n": "Pixieset",
+   "ru": "пиксисет",
+   "sec": "Фото",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "pixieset.com",
+     "s": "cut",
+     "kb": 29
+    }
+   ]
+  },
+  {
+   "n": "Imgur",
+   "ru": "имгур",
+   "sec": "Фото",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "imgur.com",
+     "s": "ok",
+     "kb": 92
+    },
+    {
+     "d": "i.imgur.com",
+     "s": "ok",
+     "kb": 92
+    }
+   ]
+  },
+  {
+   "n": "Booking.com",
+   "ru": "букинг",
+   "sec": "Поездки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.booking.com",
+     "s": "ok",
+     "kb": 70
+    }
+   ]
+  },
+  {
+   "n": "Airbnb",
+   "ru": "эйрбнб",
+   "sec": "Поездки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.airbnb.com",
+     "s": "ok",
+     "kb": 61
+    }
+   ]
+  },
+  {
+   "n": "Tripadvisor",
+   "ru": "трипадвизор",
+   "sec": "Поездки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.tripadvisor.com",
+     "s": "ok",
+     "kb": 71
+    }
+   ]
+  },
+  {
+   "n": "Skyscanner",
+   "ru": "скайсканер",
+   "sec": "Поездки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.skyscanner.net",
+     "s": "ok",
+     "kb": 92
+    }
+   ]
+  },
+  {
+   "n": "Windy",
+   "ru": "винди",
+   "sec": "Поездки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.windy.com",
+     "s": "ok",
+     "kb": 83
+    }
+   ]
+  },
+  {
+   "n": "Flightradar24",
+   "ru": "флайтрадар",
+   "sec": "Поездки",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.flightradar24.com",
+     "s": "ok",
+     "kb": 81
+    }
+   ]
+  },
+  {
+   "n": "PayPal",
+   "ru": "пейпал",
+   "sec": "Деньги",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.paypal.com",
+     "s": "ok",
+     "kb": 108
+    }
+   ]
+  },
+  {
+   "n": "Wise",
+   "ru": "вайз",
+   "sec": "Деньги",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "wise.com",
+     "s": "geo",
+     "kb": 43
+    }
+   ]
+  },
+  {
+   "n": "Payoneer",
+   "ru": "пайонир",
+   "sec": "Деньги",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.payoneer.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Binance",
+   "ru": "бинанс",
+   "sec": "Деньги",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.binance.com",
+     "s": "ok",
+     "kb": 42
+    }
+   ]
+  },
+  {
+   "n": "Bybit",
+   "ru": "байбит",
+   "sec": "Деньги",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.bybit.com",
+     "s": "ok",
+     "kb": 99
+    }
+   ]
+  },
+  {
+   "n": "TradingView",
+   "ru": "трейдингвью",
+   "sec": "Деньги",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.tradingview.com",
+     "s": "ok",
+     "kb": 143
+    }
+   ]
+  },
+  {
+   "n": "Upwork",
+   "ru": "апворк",
+   "sec": "Работа",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.upwork.com",
+     "s": "cut",
+     "kb": 29
+    }
+   ]
+  },
+  {
+   "n": "Fiverr",
+   "ru": "файвер",
+   "sec": "Работа",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.fiverr.com",
+     "s": "cut",
+     "kb": 24
+    }
+   ]
+  },
+  {
+   "n": "Deel",
+   "ru": "дил",
+   "sec": "Работа",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "www.deel.com",
+     "s": "cut",
+     "kb": 27
+    }
+   ]
+  },
+  {
+   "n": "ChatGPT",
+   "ru": "чат гпт",
+   "sec": "ИИ",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "chatgpt.com",
+     "s": "geo",
+     "kb": 66
+    },
+    {
+     "d": "api.openai.com",
+     "s": "geo",
+     "kb": 19
+    }
+   ]
+  },
+  {
+   "n": "Gemini",
+   "ru": "джемини",
+   "sec": "ИИ",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "gemini.google.com",
+     "s": "ok",
+     "kb": 173
+    },
+    {
+     "d": "generativelanguage.googleapis.com",
+     "s": "ok",
+     "kb": 13
+    }
+   ]
+  },
+  {
+   "n": "Copilot",
+   "ru": "копайлот",
+   "sec": "ИИ",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "copilot.microsoft.com",
+     "s": "geo",
+     "kb": 50
+    }
+   ]
+  },
+  {
+   "n": "Perplexity",
+   "ru": "перплексити",
+   "sec": "ИИ",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.perplexity.ai",
+     "s": "ok",
+     "kb": 69
+    }
+   ]
+  },
+  {
+   "n": "Midjourney",
+   "ru": "миджорни",
+   "sec": "ИИ",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.midjourney.com",
+     "s": "ok",
+     "kb": 146
+    }
+   ]
+  },
+  {
+   "n": "Grok",
+   "ru": "грок",
+   "sec": "ИИ",
+   "s": "geo",
+   "parts": [
+    {
+     "d": "grok.com",
+     "s": "geo",
+     "kb": 24
+    }
+   ]
+  },
+  {
+   "n": "DeepSeek",
+   "ru": "дипсик",
+   "sec": "ИИ",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "chat.deepseek.com",
+     "s": "ok",
+     "kb": 58
+    }
+   ]
+  },
+  {
+   "n": "Suno",
+   "ru": "суно",
+   "sec": "ИИ",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "suno.com",
+     "s": "ok",
+     "kb": 116
+    }
+   ]
+  },
+  {
+   "n": "Runway",
+   "ru": "ранвей",
+   "sec": "ИИ",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "runwayml.com",
+     "s": "cut",
+     "kb": 26
+    }
+   ]
+  },
+  {
+   "n": "ElevenLabs",
+   "ru": "элевенлабс",
+   "sec": "ИИ",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "elevenlabs.io",
+     "s": "ok",
+     "kb": 40
+    }
+   ]
+  },
+  {
+   "n": "Speedtest",
+   "ru": "спидтест",
+   "sec": "Прочее",
+   "s": "block",
+   "parts": [
+    {
+     "d": "www.speedtest.net",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Fast.com",
+   "ru": "фаст",
+   "sec": "Прочее",
+   "s": "cut",
+   "parts": [
+    {
+     "d": "fast.com",
+     "s": "cut",
+     "kb": 19
+    }
+   ]
+  },
+  {
+   "n": "Proton",
+   "ru": "протон",
+   "sec": "Прочее",
+   "s": "block",
+   "parts": [
+    {
+     "d": "proton.me",
+     "s": "block",
+     "kb": 0
+    },
+    {
+     "d": "mail.proton.me",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "Gmail",
+   "ru": "гмейл",
+   "sec": "Прочее",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "mail.google.com",
+     "s": "ok",
+     "kb": 22
+    }
+   ]
+  },
+  {
+   "n": "Google",
+   "ru": "гугл",
+   "sec": "Прочее",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.google.com",
+     "s": "ok",
+     "kb": 78
+    }
+   ]
+  },
+  {
+   "n": "Google Play",
+   "ru": "гугл плей",
+   "sec": "Прочее",
+   "s": "block",
+   "parts": [
+    {
+     "d": "play.google.com",
+     "s": "block",
+     "kb": 0
+    }
+   ]
+  },
+  {
+   "n": "App Store",
+   "ru": "апп стор",
+   "sec": "Прочее",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "apps.apple.com",
+     "s": "ok",
+     "kb": 143
+    }
+   ]
+  },
+  {
+   "n": "Microsoft",
+   "ru": "майкрософт",
+   "sec": "Прочее",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.microsoft.com",
+     "s": "ok",
+     "kb": 78
+    },
+    {
+     "d": "login.live.com",
+     "s": "ok",
+     "kb": 71
+    }
+   ]
+  },
+  {
+   "n": "Mozilla",
+   "ru": "мозилла",
+   "sec": "Прочее",
+   "s": "ok",
+   "parts": [
+    {
+     "d": "www.mozilla.org",
+     "s": "ok",
+     "kb": 93
+    },
+    {
+     "d": "addons.mozilla.org",
+     "s": "ok",
+     "kb": 70
+    }
+   ]
+  }
+ ]
+}

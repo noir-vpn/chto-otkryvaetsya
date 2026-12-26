@@ -1,0 +1,6 @@
+# Один адрес на строку: сайт или домен с картинками. Попадёт в ночную проверку.
+edhrec.com
+deckbox.org
+pawpeds.com
+allbreedpedigree.com
+garnstudio.com

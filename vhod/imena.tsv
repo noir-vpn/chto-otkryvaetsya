@@ -1,0 +1,219 @@
+# имя	домены через запятую	раздел	как пишут по-русски
+Discord	discord.com,cdn.discordapp.com,gateway.discord.gg	Общение	дискорд
+WhatsApp	web.whatsapp.com,mmg.whatsapp.net	Общение	ватсап
+Telegram	telegram.org,web.telegram.org,t.me,api.telegram.org	Общение	телеграм
+Signal	signal.org,chat.signal.org	Общение	сигнал
+Viber	www.viber.com	Общение	вайбер
+Zoom	zoom.us	Общение	зум
+Google Meet	meet.google.com	Общение	гугл мит
+Slack	slack.com	Работа	слак
+Instagram	www.instagram.com,scontent.cdninstagram.com	Соцсети	инстаграм
+Facebook	www.facebook.com	Соцсети	фейсбук
+X (Twitter)	x.com,pbs.twimg.com	Соцсети	твиттер
+TikTok	www.tiktok.com	Соцсети	тикток
+LinkedIn	www.linkedin.com	Соцсети	линкедин
+Pinterest	www.pinterest.com,i.pinimg.com	Соцсети	пинтерест
+Reddit	www.reddit.com,i.redd.it	Соцсети	реддит
+Tumblr	www.tumblr.com	Соцсети	тамблер
+Snapchat	www.snapchat.com	Соцсети	снапчат
+Quora	www.quora.com	Соцсети	квора
+Medium	medium.com,miro.medium.com	Чтение	медиум
+Patreon	www.patreon.com,c10.patreonusercontent.com	Соцсети	патреон
+YouTube	www.youtube.com,i.ytimg.com	Видео	ютуб
+Twitch	www.twitch.tv,static-cdn.jtvnw.net	Видео	твич
+Vimeo	vimeo.com	Видео	вимео
+Netflix	www.netflix.com	Видео	нетфликс
+IMDb	www.imdb.com	Видео	имдб
+Letterboxd	letterboxd.com	Видео	летербоксд
+Crunchyroll	www.crunchyroll.com	Видео	кранчиролл
+Spotify	open.spotify.com,i.scdn.co	Музыка	спотифай
+SoundCloud	soundcloud.com	Музыка	саундклауд
+Bandcamp	bandcamp.com,f4.bcbits.com	Музыка	бэндкэмп
+Beatport	www.beatport.com	Музыка	битпорт
+Splice	splice.com	Музыка	сплайс
+Genius	genius.com	Музыка	гениус
+Last.fm	www.last.fm	Музыка	ласт фм
+Discogs	www.discogs.com	Музыка	дискогс
+MuseScore	musescore.com	Музыка	мьюзскор
+Steam	store.steampowered.com,steamcommunity.com	Игры	стим
+Epic Games	store.epicgames.com,www.epicgames.com	Игры	эпик геймс
+Roblox	www.roblox.com,tr.rbxcdn.com	Игры	роблокс
+EA	www.ea.com	Игры	ея
+Battle.net	battle.net,us.battle.net	Игры	батлнет
+Riot Games	www.riotgames.com	Игры	риот
+Faceit	www.faceit.com	Игры	фейсит
+GOG	www.gog.com	Игры	гог
+itch.io	itch.io,img.itch.zone	Игры	итч
+Modrinth	modrinth.com,cdn.modrinth.com	Игры	модринт
+CurseForge	www.curseforge.com,mediafilez.forgecdn.net	Игры	курсфордж
+Nexus Mods	www.nexusmods.com,staticdelivery.nexusmods.com	Игры	нексус модс
+Minecraft	www.minecraft.net,session.minecraft.net	Игры	майнкрафт
+PlayStation	store.playstation.com	Игры	плейстейшен
+Xbox	www.xbox.com	Игры	иксбокс
+Nintendo	www.nintendo.com	Игры	нинтендо
+Unity	unity.com,packages.unity.com	Разработка	юнити
+Unreal Engine	www.unrealengine.com	Разработка	анрил
+Chess.com	www.chess.com	Игры	чесс ком
+Lichess	lichess.org	Игры	личесс
+BoardGameGeek	boardgamegeek.com,cf.geekdo-images.com	Настолки	бгг
+Roll20	roll20.net	Настолки	ролл20
+Foundry VTT	foundryvtt.com	Настолки	фаундри
+D&D Beyond	www.dndbeyond.com	Настолки	днд бейонд
+Scryfall	scryfall.com,cards.scryfall.io/normal/front/0/0/0000579f-7b35-4ed3-b44c-db2a538066fe.jpg	Настолки	скрайфол
+EDHREC	edhrec.com	Настолки	эдхрек
+Deckbox	deckbox.org	Настолки	декбокс
+Moxfield	www.moxfield.com	Настолки	моксфилд
+Cardmarket	www.cardmarket.com	Настолки	кардмаркет
+GitHub	github.com,raw.githubusercontent.com,objects.githubusercontent.com,codeload.github.com	Разработка	гитхаб
+GitHub Pages	pages.github.com	Разработка	гитхаб пейджес
+GitLab	gitlab.com	Разработка	гитлаб
+Bitbucket	bitbucket.org	Разработка	битбакет
+Stack Overflow	stackoverflow.com	Разработка	стэк оверфлоу
+Docker Hub	hub.docker.com,registry-1.docker.io,production.cloudflare.docker.com	Разработка	докер хаб
+npm	www.npmjs.com,registry.npmjs.org	Разработка	нпм
+PyPI	pypi.org,files.pythonhosted.org	Разработка	пайпи
+Hugging Face	huggingface.co	Разработка	хаггинг фейс
+Kaggle	www.kaggle.com	Разработка	кагл
+crates.io	crates.io,static.crates.io	Разработка	крейтс
+Go	proxy.golang.org,go.dev	Разработка	го
+Maven Central	repo1.maven.org	Разработка	мавен
+RubyGems	rubygems.org	Разработка	рубиджемс
+NuGet	www.nuget.org,api.nuget.org	Разработка	нагет
+Packagist	packagist.org	Разработка	пакагист
+Terraform	registry.terraform.io,releases.hashicorp.com	Разработка	терраформ
+JetBrains	www.jetbrains.com,plugins.jetbrains.com,download.jetbrains.com	Разработка	джетбрейнс
+VS Code	code.visualstudio.com,marketplace.visualstudio.com	Разработка	вс код
+Android Developers	developer.android.com,dl.google.com	Разработка	андроид студио
+Flutter	flutter.dev,pub.dev	Разработка	флаттер
+Homebrew	brew.sh,formulae.brew.sh	Разработка	хоумбрю
+Cloudflare	www.cloudflare.com,dash.cloudflare.com	Разработка	клаудфлер
+Vercel	vercel.com	Разработка	верцел
+Netlify	www.netlify.com,app.netlify.com	Разработка	нетлифай
+Heroku	www.heroku.com	Разработка	хероку
+Supabase	supabase.com	Разработка	супабейс
+Postman	www.postman.com	Разработка	постман
+Sentry	sentry.io	Разработка	сентри
+Arduino	www.arduino.cc,downloads.arduino.cc	Разработка	ардуино
+ESPHome	esphome.io	Разработка	есп хоум
+Home Assistant	www.home-assistant.io	Разработка	хоум ассистант
+Nabu Casa	www.nabucasa.com	Разработка	набу каса
+Raspberry Pi	www.raspberrypi.com	Разработка	распберри
+OpenWrt	openwrt.org,downloads.openwrt.org	Разработка	опенврт
+Figma	www.figma.com,api.figma.com	Дизайн	фигма
+Framer	www.framer.com,framerusercontent.com	Дизайн	фреймер
+Webflow	webflow.com,assets.website-files.com	Дизайн	вебфлоу
+Tilda	tilda.cc,static.tildacdn.com	Дизайн	тильда
+Wix	www.wix.com,static.wixstatic.com	Дизайн	викс
+Canva	www.canva.com	Дизайн	канва
+Miro	miro.com	Работа	миро
+Notion	www.notion.so,www.notion.com	Работа	ноушен
+Trello	trello.com	Работа	трелло
+Atlassian	www.atlassian.com	Работа	атлассиан
+Airtable	www.airtable.com	Работа	эйртейбл
+ClickUp	clickup.com	Работа	кликап
+Dropbox	www.dropbox.com	Работа	дропбокс
+WeTransfer	wetransfer.com	Работа	витрансфер
+Behance	www.behance.net,mir-s3-cdn-cf.behance.net	Дизайн	беханс
+Dribbble	dribbble.com,cdn.dribbble.com	Дизайн	дрибл
+ArtStation	www.artstation.com,cdna.artstation.com	Дизайн	артстейшен
+DeviantArt	www.deviantart.com	Дизайн	девиантарт
+Freepik	www.freepik.com,img.freepik.com	Дизайн	фрипик
+Shutterstock	www.shutterstock.com	Дизайн	шаттерсток
+Unsplash	unsplash.com,images.unsplash.com	Дизайн	ансплэш
+Envato	elements.envato.com	Дизайн	энвато
+Adobe	www.adobe.com,helpx.adobe.com	Дизайн	адоб
+Google Fonts	fonts.google.com,fonts.gstatic.com	Дизайн	гугл шрифты
+SketchUp 3D Warehouse	3dwarehouse.sketchup.com,extensions.sketchup.com	Дизайн	скетчап
+Autodesk	www.autodesk.com	Дизайн	автодеск
+Blender	www.blender.org,extensions.blender.org	Дизайн	блендер
+Sketchfab	sketchfab.com	Дизайн	скетчфаб
+Printables	www.printables.com,media.printables.com	3D-печать	принтаблс
+MakerWorld	makerworld.com	3D-печать	мейкерворлд
+Thingiverse	www.thingiverse.com,cdn.thingiverse.com	3D-печать	тингиверс
+Thangs	thangs.com	3D-печать	тангс
+Prusa	www.prusa3d.com,forum.prusa3d.com	3D-печать	пруса
+LightBurn	lightburnsoftware.com	3D-печать	лайтбёрн
+Vectric	www.vectric.com	3D-печать	вектрик
+Coursera	www.coursera.org	Учёба	курсера
+Udemy	www.udemy.com	Учёба	юдеми
+edX	www.edx.org	Учёба	эдкс
+Khan Academy	www.khanacademy.org	Учёба	кхан
+Duolingo	www.duolingo.com	Учёба	дуолинго
+Quizlet	quizlet.com	Учёба	квизлет
+italki	www.italki.com	Учёба	италки
+Overleaf	www.overleaf.com	Учёба	оверлиф
+arXiv	arxiv.org	Учёба	архив
+ResearchGate	www.researchgate.net	Учёба	рисёрчгейт
+ScienceDirect	www.sciencedirect.com	Учёба	сайенс дайрект
+Springer	link.springer.com	Учёба	шпрингер
+JSTOR	www.jstor.org	Учёба	джейстор
+Google Scholar	scholar.google.com	Учёба	гугл академия
+Internet Archive	archive.org,web.archive.org	Чтение	веб архив
+Wikipedia	ru.wikipedia.org,upload.wikimedia.org	Чтение	википедия
+AO3	archiveofourown.org	Чтение	ао3
+Wattpad	www.wattpad.com	Чтение	ваттпад
+Фикбук	ficbook.net	Чтение	фикбук
+FanFiction.net	www.fanfiction.net	Чтение	фанфикшен
+Goodreads	www.goodreads.com	Чтение	гудридс
+MangaDex	mangadex.org	Чтение	мангадекс
+DeepL	www.deepl.com	Работа	дипл
+Grammarly	www.grammarly.com	Работа	граммарли
+Reverso	www.reverso.net	Работа	реверсо
+Strava	www.strava.com	Спорт	страва
+Garmin Connect	connect.garmin.com	Спорт	гармин
+Komoot	www.komoot.com	Спорт	комут
+Zwift	www.zwift.com	Спорт	звифт
+MyFitnessPal	www.myfitnesspal.com	Спорт	майфитнеспал
+theCrag	www.thecrag.com	Спорт	крэг
+Ravelry	www.ravelry.com	Рукоделие	равелри
+DROPS Design	www.garnstudio.com	Рукоделие	дропс
+Etsy	www.etsy.com,i.etsystatic.com	Покупки	этси
+eBay	www.ebay.com,i.ebayimg.com	Покупки	ебей
+Amazon	www.amazon.com,m.media-amazon.com	Покупки	амазон
+iHerb	www.iherb.com	Покупки	айхерб
+AliExpress	www.aliexpress.com	Покупки	алиэкспресс
+BrickLink	www.bricklink.com	Рукоделие	бриклинк
+PawPeds	www.pawpeds.com	Животные	павпедс
+AllBreedPedigree	www.allbreedpedigree.com	Животные	олбрид
+FamilySearch	www.familysearch.org	Родословная	фэмили сёрч
+MyHeritage	www.myheritage.com	Родословная	май херитейдж
+Geni	www.geni.com	Родословная	джени
+GEDmatch	www.gedmatch.com	Родословная	гедматч
+Flickr	www.flickr.com,live.staticflickr.com	Фото	фликр
+500px	500px.com	Фото	500 пикселей
+Pixieset	pixieset.com	Фото	пиксисет
+Imgur	imgur.com,i.imgur.com	Фото	имгур
+Booking.com	www.booking.com	Поездки	букинг
+Airbnb	www.airbnb.com	Поездки	эйрбнб
+Tripadvisor	www.tripadvisor.com	Поездки	трипадвизор
+Skyscanner	www.skyscanner.net	Поездки	скайсканер
+Windy	www.windy.com	Поездки	винди
+Flightradar24	www.flightradar24.com	Поездки	флайтрадар
+PayPal	www.paypal.com	Деньги	пейпал
+Wise	wise.com	Деньги	вайз
+Payoneer	www.payoneer.com	Деньги	пайонир
+Binance	www.binance.com	Деньги	бинанс
+Bybit	www.bybit.com	Деньги	байбит
+TradingView	www.tradingview.com	Деньги	трейдингвью
+Upwork	www.upwork.com	Работа	апворк
+Fiverr	www.fiverr.com	Работа	файвер
+Deel	www.deel.com	Работа	дил
+ChatGPT	chatgpt.com,api.openai.com/v1/models	ИИ	чат гпт
+Gemini	gemini.google.com,generativelanguage.googleapis.com/v1beta/models	ИИ	джемини
+Copilot	copilot.microsoft.com	ИИ	копайлот
+Perplexity	www.perplexity.ai	ИИ	перплексити
+Midjourney	www.midjourney.com	ИИ	миджорни
+Grok	grok.com	ИИ	грок
+DeepSeek	chat.deepseek.com	ИИ	дипсик
+Suno	suno.com	ИИ	суно
+Runway	runwayml.com	ИИ	ранвей
+ElevenLabs	elevenlabs.io	ИИ	элевенлабс
+Speedtest	www.speedtest.net	Прочее	спидтест
+Fast.com	fast.com	Прочее	фаст
+Proton	proton.me,mail.proton.me	Прочее	протон
+Gmail	mail.google.com	Прочее	гмейл
+Google	www.google.com	Прочее	гугл
+Google Play	play.google.com	Прочее	гугл плей
+App Store	apps.apple.com	Прочее	апп стор
+Microsoft	www.microsoft.com,login.live.com	Прочее	майкрософт
+Mozilla	www.mozilla.org,addons.mozilla.org	Прочее	мозилла
