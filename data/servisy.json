@@ -1,14 +1,14 @@
 {
  "day": "2026-12-26",
- "checked": 14980,
+ "checked": 14982,
  "count": {
-  "ok": 5081,
-  "geo": 585,
-  "dns": 4,
-  "cut": 5266,
-  "block": 868,
-  "?": 3068,
-  "flaky": 108
+  "geo": 588,
+  "ok": 5128,
+  "dns": 11,
+  "?": 3071,
+  "block": 869,
+  "cut": 5311,
+  "flaky": 4
  },
  "services": [
   {
@@ -234,12 +234,12 @@
     {
      "d": "www.pinterest.com",
      "s": "ok",
-     "kb": 161
+     "kb": 157
     },
     {
      "d": "i.pinimg.com",
      "s": "ok",
-     "kb": 43
+     "kb": 22
     }
    ]
   },
@@ -252,7 +252,7 @@
     {
      "d": "www.reddit.com",
      "s": "ok",
-     "kb": 156
+     "kb": 152
     },
     {
      "d": "i.redd.it",
@@ -270,7 +270,7 @@
     {
      "d": "www.tumblr.com",
      "s": "ok",
-     "kb": 148
+     "kb": 149
     }
    ]
   },
@@ -381,7 +381,7 @@
     {
      "d": "vimeo.com",
      "s": "ok",
-     "kb": 155
+     "kb": 153
     }
    ]
   },
@@ -420,7 +420,7 @@
     {
      "d": "letterboxd.com",
      "s": "ok",
-     "kb": 147
+     "kb": 151
     }
    ]
   },
@@ -433,7 +433,7 @@
     {
      "d": "www.crunchyroll.com",
      "s": "cut",
-     "kb": 20
+     "kb": 18
     }
    ]
   },
@@ -446,7 +446,7 @@
     {
      "d": "open.spotify.com",
      "s": "ok",
-     "kb": 69
+     "kb": 82
     },
     {
      "d": "i.scdn.co",
@@ -495,7 +495,7 @@
     {
      "d": "www.beatport.com",
      "s": "ok",
-     "kb": 154
+     "kb": 150
     }
    ]
   },
@@ -508,7 +508,7 @@
     {
      "d": "splice.com",
      "s": "ok",
-     "kb": 101
+     "kb": 100
     }
    ]
   },
@@ -521,7 +521,7 @@
     {
      "d": "genius.com",
      "s": "ok",
-     "kb": 80
+     "kb": 79
     }
    ]
   },
@@ -547,7 +547,7 @@
     {
      "d": "www.discogs.com",
      "s": "ok",
-     "kb": 149
+     "kb": 144
     }
    ]
   },
@@ -560,7 +560,7 @@
     {
      "d": "musescore.com",
      "s": "ok",
-     "kb": 154
+     "kb": 148
     }
    ]
   },
@@ -573,7 +573,7 @@
     {
      "d": "store.steampowered.com",
      "s": "ok",
-     "kb": 159
+     "kb": 151
     },
     {
      "d": "steamcommunity.com",
@@ -591,7 +591,7 @@
     {
      "d": "store.epicgames.com",
      "s": "ok",
-     "kb": 149
+     "kb": 147
     },
     {
      "d": "www.epicgames.com",
@@ -684,7 +684,7 @@
     {
      "d": "www.gog.com",
      "s": "ok",
-     "kb": 154
+     "kb": 155
     }
    ]
   },
@@ -733,12 +733,12 @@
     {
      "d": "www.curseforge.com",
      "s": "ok",
-     "kb": 149
+     "kb": 145
     },
     {
      "d": "mediafilez.forgecdn.net",
      "s": "ok",
-     "kb": 76
+     "kb": 14
     }
    ]
   },
@@ -751,12 +751,12 @@
     {
      "d": "www.nexusmods.com",
      "s": "ok",
-     "kb": 147
+     "kb": 150
     },
     {
      "d": "staticdelivery.nexusmods.com",
      "s": "ok",
-     "kb": 20
+     "kb": 19
     }
    ]
   },
@@ -826,7 +826,7 @@
     {
      "d": "unity.com",
      "s": "ok",
-     "kb": 159
+     "kb": 156
     },
     {
      "d": "packages.unity.com",
@@ -883,7 +883,7 @@
     {
      "d": "boardgamegeek.com",
      "s": "ok",
-     "kb": 151
+     "kb": 144
     },
     {
      "d": "cf.geekdo-images.com",
@@ -927,7 +927,7 @@
     {
      "d": "www.dndbeyond.com",
      "s": "ok",
-     "kb": 168
+     "kb": 164
     }
    ]
   },
@@ -1051,7 +1051,7 @@
     {
      "d": "gitlab.com",
      "s": "ok",
-     "kb": 110
+     "kb": 108
     }
    ]
   },
@@ -1064,7 +1064,7 @@
     {
      "d": "bitbucket.org",
      "s": "ok",
-     "kb": 165
+     "kb": 155
     }
    ]
   },
@@ -1077,7 +1077,7 @@
     {
      "d": "stackoverflow.com",
      "s": "ok",
-     "kb": 146
+     "kb": 150
     }
    ]
   },
@@ -1090,7 +1090,7 @@
     {
      "d": "hub.docker.com",
      "s": "ok",
-     "kb": 146
+     "kb": 151
     },
     {
      "d": "registry-1.docker.io",
@@ -1113,7 +1113,7 @@
     {
      "d": "www.npmjs.com",
      "s": "ok",
-     "kb": 147
+     "kb": 149
     },
     {
      "d": "registry.npmjs.org",
@@ -1149,7 +1149,7 @@
     {
      "d": "huggingface.co",
      "s": "ok",
-     "kb": 188
+     "kb": 181
     }
    ]
   },
@@ -1162,7 +1162,7 @@
     {
      "d": "www.kaggle.com",
      "s": "ok",
-     "kb": 57
+     "kb": 58
     }
    ]
   },
@@ -1332,7 +1332,7 @@
     {
      "d": "dl.google.com",
      "s": "ok",
-     "kb": 79
+     "kb": 78
     }
    ]
   },
@@ -1350,7 +1350,7 @@
     {
      "d": "pub.dev",
      "s": "ok",
-     "kb": 70
+     "kb": 69
     }
    ]
   },
@@ -1368,7 +1368,7 @@
     {
      "d": "formulae.brew.sh",
      "s": "ok",
-     "kb": 56
+     "kb": 55
     }
    ]
   },
@@ -1399,7 +1399,7 @@
     {
      "d": "vercel.com",
      "s": "ok",
-     "kb": 92
+     "kb": 93
     }
    ]
   },
@@ -1557,7 +1557,7 @@
     {
      "d": "downloads.openwrt.org",
      "s": "ok",
-     "kb": 60
+     "kb": 62
     }
    ]
   },
@@ -1570,7 +1570,7 @@
     {
      "d": "www.figma.com",
      "s": "ok",
-     "kb": 169
+     "kb": 158
     },
     {
      "d": "api.figma.com",
@@ -1588,12 +1588,12 @@
     {
      "d": "www.framer.com",
      "s": "cut",
-     "kb": 28
+     "kb": 27
     },
     {
      "d": "framerusercontent.com",
      "s": "cut",
-     "kb": 27
+     "kb": 28
     }
    ]
   },
@@ -1629,7 +1629,7 @@
     {
      "d": "static.tildacdn.com",
      "s": "ok",
-     "kb": 14
+     "kb": 26
     }
    ]
   },
@@ -1642,7 +1642,7 @@
     {
      "d": "www.wix.com",
      "s": "ok",
-     "kb": 150
+     "kb": 152
     },
     {
      "d": "static.wixstatic.com",
@@ -1717,7 +1717,7 @@
     {
      "d": "www.atlassian.com",
      "s": "ok",
-     "kb": 159
+     "kb": 166
     }
    ]
   },
@@ -1756,7 +1756,7 @@
     {
      "d": "www.dropbox.com",
      "s": "ok",
-     "kb": 152
+     "kb": 149
     }
    ]
   },
@@ -1911,7 +1911,7 @@
     {
      "d": "www.adobe.com",
      "s": "ok",
-     "kb": 73
+     "kb": 74
     },
     {
      "d": "helpx.adobe.com",
@@ -1929,7 +1929,7 @@
     {
      "d": "fonts.google.com",
      "s": "ok",
-     "kb": 111
+     "kb": 112
     },
     {
      "d": "fonts.gstatic.com",
@@ -1978,12 +1978,12 @@
     {
      "d": "www.blender.org",
      "s": "ok",
-     "kb": 147
+     "kb": 152
     },
     {
      "d": "extensions.blender.org",
      "s": "ok",
-     "kb": 76
+     "kb": 70
     }
    ]
   },
@@ -2009,7 +2009,7 @@
     {
      "d": "www.printables.com",
      "s": "ok",
-     "kb": 146
+     "kb": 149
     },
     {
      "d": "media.printables.com",
@@ -2027,7 +2027,7 @@
     {
      "d": "makerworld.com",
      "s": "ok",
-     "kb": 149
+     "kb": 146
     }
    ]
   },
@@ -2040,7 +2040,7 @@
     {
      "d": "www.thingiverse.com",
      "s": "ok",
-     "kb": 53
+     "kb": 52
     },
     {
      "d": "cdn.thingiverse.com",
@@ -2058,7 +2058,7 @@
     {
      "d": "thangs.com",
      "s": "cut",
-     "kb": 29
+     "kb": 28
     }
    ]
   },
@@ -2071,7 +2071,7 @@
     {
      "d": "www.prusa3d.com",
      "s": "cut",
-     "kb": 26
+     "kb": 25
     },
     {
      "d": "forum.prusa3d.com",
@@ -2141,7 +2141,7 @@
     {
      "d": "www.edx.org",
      "s": "geo",
-     "kb": 18
+     "kb": 16
     }
    ]
   },
@@ -2180,7 +2180,7 @@
     {
      "d": "quizlet.com",
      "s": "ok",
-     "kb": 148
+     "kb": 147
     }
    ]
   },
@@ -2193,7 +2193,7 @@
     {
      "d": "www.italki.com",
      "s": "ok",
-     "kb": 71
+     "kb": 70
     }
    ]
   },
@@ -2206,7 +2206,7 @@
     {
      "d": "www.overleaf.com",
      "s": "ok",
-     "kb": 76
+     "kb": 77
     }
    ]
   },
@@ -2232,7 +2232,7 @@
     {
      "d": "www.researchgate.net",
      "s": "ok",
-     "kb": 151
+     "kb": 147
     }
    ]
   },
@@ -2315,7 +2315,7 @@
     {
      "d": "ru.wikipedia.org",
      "s": "ok",
-     "kb": 98
+     "kb": 99
     },
     {
      "d": "upload.wikimedia.org",
@@ -2372,7 +2372,7 @@
     {
      "d": "www.fanfiction.net",
      "s": "cut",
-     "kb": 29
+     "kb": 28
     }
    ]
   },
@@ -2502,7 +2502,7 @@
     {
      "d": "www.myfitnesspal.com",
      "s": "ok",
-     "kb": 156
+     "kb": 147
     }
    ]
   },
@@ -2549,7 +2549,7 @@
    "n": "Etsy",
    "ru": "этси",
    "sec": "Покупки",
-   "s": "ok",
+   "s": "half",
    "parts": [
     {
      "d": "www.etsy.com",
@@ -2558,8 +2558,8 @@
     },
     {
      "d": "i.etsystatic.com",
-     "s": "flaky",
-     "kb": 31
+     "s": "cut",
+     "kb": 13
     }
    ]
   },
@@ -2585,17 +2585,17 @@
    "n": "Amazon",
    "ru": "амазон",
    "sec": "Покупки",
-   "s": "flaky",
+   "s": "ok",
    "parts": [
     {
      "d": "www.amazon.com",
-     "s": "flaky",
+     "s": "ok",
      "kb": 79
     },
     {
      "d": "m.media-amazon.com",
      "s": "ok",
-     "kb": 17
+     "kb": 15
     }
    ]
   },
@@ -2621,7 +2621,7 @@
     {
      "d": "www.aliexpress.com",
      "s": "ok",
-     "kb": 30
+     "kb": 31
     }
    ]
   },
@@ -2826,7 +2826,7 @@
     {
      "d": "www.skyscanner.net",
      "s": "ok",
-     "kb": 92
+     "kb": 91
     }
    ]
   },
@@ -2839,7 +2839,7 @@
     {
      "d": "www.windy.com",
      "s": "ok",
-     "kb": 83
+     "kb": 84
     }
    ]
   },
@@ -3000,7 +3000,7 @@
     {
      "d": "gemini.google.com",
      "s": "ok",
-     "kb": 173
+     "kb": 164
     },
     {
      "d": "generativelanguage.googleapis.com",
@@ -3044,7 +3044,7 @@
     {
      "d": "www.midjourney.com",
      "s": "ok",
-     "kb": 146
+     "kb": 151
     }
    ]
   },
@@ -3166,7 +3166,7 @@
     {
      "d": "mail.google.com",
      "s": "ok",
-     "kb": 22
+     "kb": 21
     }
    ]
   },
@@ -3179,7 +3179,7 @@
     {
      "d": "www.google.com",
      "s": "ok",
-     "kb": 78
+     "kb": 80
     }
    ]
   },
@@ -3205,7 +3205,7 @@
     {
      "d": "apps.apple.com",
      "s": "ok",
-     "kb": 143
+     "kb": 121
     }
    ]
   },
@@ -3241,7 +3241,7 @@
     {
      "d": "addons.mozilla.org",
      "s": "ok",
-     "kb": 70
+     "kb": 68
     }
    ]
   }
