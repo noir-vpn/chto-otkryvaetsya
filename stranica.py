@@ -193,8 +193,8 @@ const load=()=>w||(w=fetch('sajty.json').then(r=>r.json()).then(j=>{{A=j;show()}
 const put=(n,s,h,x)=>{{o.replaceChildren();const a=document.createElement(h?'a':'span');a.textContent=n;if(h)a.href=h;const b=document.createElement('span');b.className='s '+C[s];b.style.fontSize='inherit';b.textContent=' '+L[s];o.append(a,b);if(x){{const m=document.createElement('small');m.textContent=x;o.append(m)}}}};
 const T={{cut:'Начинает грузиться и замолкает на первых килобайтах. Сам сайт работает.',block:'Соединение не проходит. За границей в тот же час открылся.',dns:'Из России не выдаётся адрес.',geo:'Отказ пришёл от самого сайта.',flaky:'В одних попытках открылся, в других завис.',ok:'Открылся целиком с домашнего интернета.',half:'Сам сайт открывается, картинки или файлы нет.'}};
 function show(){{let v=q.value.trim().toLowerCase().replace(/^https?:\\/\\//,'').replace(/\\/.*$/,'').replace(/^www\\./,'');if(v.length<2){{o.replaceChildren();return}}
-const m=S.find(s=>s[0].toLowerCase()===v||s[1]===v||s[4].some(d=>d.replace(/^www\\./,'')===v))||S.find(s=>s[0].toLowerCase().startsWith(v)||s[1].startsWith(v));if(m)return put(m[0],m[2],m[3]+'/',T[m[2]]);
-if(!A)return load();let p=v;while(p.includes('.')){{for(const k in A)if(A[k].includes(p))return put(p,k,null,T[k]);p=p.slice(p.indexOf('.')+1)}}
+const m=S.find(s=>s[0].toLowerCase()===v||s[1]===v||s[4].some(d=>d.replace(/^www\\./,'')===v))||S.find(s=>s[4].some(d=>d.endsWith('.'+v)))||S.find(s=>s[0].toLowerCase().startsWith(v)||s[1].startsWith(v));if(m)return put(m[0],m[2],m[3]+'/',m[3]==='wikipedia'?'Пропадает примерно раз в два часа. Что сейчас, видно на её странице.':T[m[2]]);
+if(!A){{o.textContent='Ищу…';return load()}}let p=v;while(p.includes('.')){{for(const k in A)if(A[k].includes(p))return put(p,k,null,T[k]);p=p.slice(p.indexOf('.')+1)}}
 o.textContent=v.includes('.')?'Этот сайт ещё не проверяли. Попросите добавить на GitHub.':''}}
 q.addEventListener('focus',load,{{once:true}});q.addEventListener('input',show);
 </script>"""
