@@ -70,7 +70,7 @@ label{display:block;margin-top:28px;color:var(--dim);font-size:15px}
 ul.t{list-style:none;margin:0;padding:0}ul.t li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}ul.t a,.rest a{text-decoration:none}ul.t a:hover,.rest a:hover{text-decoration:underline}
 .rest{padding:10px 0 0;font-size:15px;color:var(--dim);max-width:none;margin:0}.rest a{color:var(--fg)}
 .s{white-space:nowrap;font-size:15px}.s.ok{color:var(--ok)}.s.mid{color:var(--mid)}.s.bad{color:var(--bad)}.s.geo{color:var(--geo)}.s.none{color:#71717A}
-table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:500}td:first-child{word-break:break-all}td .s{white-space:normal}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:500}td:first-child{overflow-wrap:anywhere}td .s{white-space:normal}
 code{font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--card);padding:2px 6px;border-radius:6px;word-break:break-all}
 .big{font-size:20px;margin:0}.cta{display:inline-block;margin:8px 0 0;padding:14px 22px;border-radius:14px;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:600}.cta:hover{background:#fff}
 footer{margin-top:80px;padding-top:22px;padding-bottom:44px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}footer p{margin:0 0 8px}
@@ -151,7 +151,7 @@ def main():
         u = page(f"docs/{slug(n)}/index.html", f"{head}: проверка {day}", desc, body, "../", f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>', foot=META if n in ("Instagram", "Facebook") else "")
         if st != "?":
             urls.append(u)
-    urls.append(wikipedia(noir, nd))
+    urls += [wikipedia(noir, nd), five()]
 
     # главная
     secs = {}
@@ -180,6 +180,7 @@ def main():
 <input id="q" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="chess.com, дискорд, scryfall"><div id="out" aria-live="polite"></div>
 <div class="bar" aria-hidden="true">{bar}</div><div class="num">{nums}</div>
 <a class="card" href="wikipedia/"><b>Википедия пропадает примерно раз в два часа</b><span>Открываем её каждые 20 секунд. Посмотреть, что сейчас</span></a>
+<a class="card" style="margin-top:12px" href="pyat-minut/"><b>VPN отваливается на пять минут и оживает сам</b><span>Нашли причину и что поменять в приложении</span></a>
 <h2>Известные сайты</h2>{tab}
 <h2>Почему сайт висит, хотя «не заблокирован»</h2><p>{WHY['cut']}</p><p>В реестре блокировок таких сайтов нет, поэтому проверка по реестру скажет, что всё хорошо.</p>
 <h2>Списки для роутера</h2><p>Всё, что не открылось, собрано в готовые списки для podkop, Xray, sing-box, Mihomo и dnsmasq. <a href="{REPO}#списки">Забрать на GitHub</a></p>
@@ -220,6 +221,29 @@ q.addEventListener('focus',load,{{once:true}});q.addEventListener('input',show);
         rd = re.sub(r"(<!-- tablica -->\n)[\s\S]*?(<!-- /tablica -->)", lambda x: x.group(1) + "\n".join(t) + "\n" + x.group(2), rd)
         open("README.md", "w", encoding="utf-8").write(rd)
     print("страниц:", len(urls), "| разделов:", len(order))
+
+
+def five():
+    """Разовый замер 26.12.2026: приветствие и пять минут тишины. Повторить: cmd/privet."""
+    rows = lambda t: "".join(f"<tr><td>{a}</td><td><span class='s {k}'>{b}</span></td></tr>" for a, b, k in t)
+    who = rows([("Xray 2026 года до версии 26.11.9 и приложения на нём, отпечаток chrome", "пять ответов, потом тишина", "bad"), ("Xray 26.11.9 (9 ноября 2026) и новее, отпечаток chrome", "проходит", "ok"), ("Отпечаток firefox, старый и новый Xray", "проходит", "ok"), ("Отпечаток safari", "пять ответов, потом тишина", "bad"), ("Прокси Telegram с маскировкой под сайт (FakeTLS)", "пять ответов, потом тишина", "bad")])
+    pace = rows([("подряд или раз в секунду", "3 ответа, потом тишина", "bad"), ("раз в 2 секунды", "4 ответа, потом тишина", "bad"), ("раз в 4 секунды", "5 ответов, потом тишина", "bad"), ("раз в 6 секунд и реже", "тишины не было", "ok")])
+    nets = rows([("OVH", "25 адресов из 26", "bad"), ("Hetzner", "21 из 24", "bad"), ("Vultr", "11 из 11", "bad"), ("GTHost", "8 из 8", "bad"), ("Scaleway", "0 из 5", "ok")])
+    body = f"""<h1>VPN отваливается на пять минут и оживает сам</h1>
+<p class="big">Часто дело не в сервере и не в вашем интернете, а в том, как приложение здоровается с сервером. Мы это измерили 26 декабря 2026 года.</p>
+<h2>Что происходит</h2><p>Фильтр у провайдера смотрит на первое сообщение соединения. Если оно похоже на Chrome 133, Safari 26 или Telegram, а таких соединений к одному адресу несколько подряд, адрес замолкает на пять минут. Соединение ещё устанавливается, но ответа нет ни на что. Потом всё снова работает, пока счётчик не наберётся заново.</p>
+<p>VPN обычно открывает десятки соединений в минуту, поэтому может попадать под это снова и снова.</p>
+<h2>Кого задевает</h2><table><tr><th>Что стоит</th><th>Что вышло</th></tr>{who}</table>
+<h2>Что делать</h2><p><b>Обновите приложение.</b> Ядро Xray с версии 26.11.9 здоровается как свежий Chrome и проходит.</p>
+<p><b>Обновления нет?</b> Откройте настройки сервера и поменяйте отпечаток (fingerprint, uTLS) с chrome или safari на firefox. В ссылке vless это часть <code>fp=chrome</code>, должно стать <code>fp=firefox</code>.</p>
+<p><b>Отпечаток уже firefox, а всё равно отваливается?</b> Значит, причина другая, и эта страница не поможет.</p>
+<h2>Сколько соединений проходит</h2><table><tr><th>Как часто</th><th>Что вышло</th></tr>{pace}</table>
+<h2>Где это включено</h2><p>Зависит от сети, где стоит сервер, а не от страны.</p><table><tr><th>Хостер</th><th>Сколько адресов замолчало</th></tr>{nets}</table>
+<h2>Как проверяли</h2><p>Обычный домашний интернет в центральной России (Ростелеком), больше 180 публичных серверов у разных хостеров, больше 2 300 соединений. Из-за границы в те же минуты 555 ответов из 555. «Проходит» засчитано, только если сразу после этого на том же адресе старое приветствие замолчало. Отдельно проверили настоящий Xray 26.9.9 и 26.12.22. Telegram проверяли имитацией его приветствия, а не самим приложением.</p>
+<p>Это один провайдер и одна ночь. На мобильном интернете пока не проверяли. Повторить можно нашей программой <a href="{REPO}/tree/main/cmd/privet">privet</a>.</p>
+<h2>В Noir это учтено</h2><p>Мы делаем VPN для России, и наши серверы здороваются как Firefox. Первые 7 дней бесплатно, карта не нужна.</p><a class="cta" href="{BOT}">Попробовать 7 дней</a><p class="dim" style="margin-top:14px">Telegram не открывается? <a href="{NOIR}">Зайдите через сайт</a>.</p>"""
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Почему VPN отваливается на пять минут и потом сам работает?", "acceptedAnswer": {"@type": "Answer", "text": "Фильтр провайдера узнаёт приветствие старого Chrome 133, Safari 26 или Telegram и после нескольких соединений подряд глушит адрес сервера на пять минут. Помогает обновить приложение (ядро Xray 26.11.9 и новее) или поставить отпечаток firefox вместо chrome."}}]}
+    return page("docs/pyat-minut/index.html", "VPN отваливается на пять минут и оживает сам: причина и что делать", "Провайдер глушит адрес сервера на пять минут, если приложение здоровается как старый Chrome. Замер 26 декабря 2026 с домашнего интернета и что поменять в настройках.", body, "../", f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
 
 
 def wikipedia(noir, nd):

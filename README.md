@@ -2,7 +2,7 @@
 
 Каждую ночь открываем около 12 тысяч зарубежных сайтов **с обычного домашнего интернета в России** и в тот же час из-за границы. Разница и есть ответ: что не пускает провайдер, что обрывается на первых килобайтах, а кто закрыл Россию сам.
 
-**[Проверить сайт](https://noir-vpn.github.io/chto-otkryvaetsya/)** · [Списки для роутера](#списки) · [Википедия по минутам](https://noir-vpn.github.io/chto-otkryvaetsya/wikipedia/) · [Как меряем](#как-меряем) · [In English](#in-english)
+**[Проверить сайт](https://noir-vpn.github.io/chto-otkryvaetsya/)** · [Списки для роутера](#списки) · [Википедия по минутам](https://noir-vpn.github.io/chto-otkryvaetsya/wikipedia/) · [VPN отваливается на пять минут](https://noir-vpn.github.io/chto-otkryvaetsya/pyat-minut/) · [Как меряем](#как-меряем) · [In English](#in-english)
 
 <!-- tablica -->
 Проверено **26 декабря 2026**: 11 912 зарубежных сайтов. Открываются 5 081, не открываются 872, обрываются 5 266, сами закрыли Россию 585, через раз 108.
@@ -60,7 +60,7 @@ Xray и XKeen: [noir.dat](https://raw.githubusercontent.com/noir-vpn/chto-otkryv
 - **Чего не видим.** Это один провайдер в одном месте. У соседа бывает иначе. На мобильном интернете иначе точно: там бывают белые списки. Звонки, игры и приложения не проверяем, только сайты.
 - **Чего не берём.** Казино, порно, пиратские сайты и политику. А общие домены хостингов вроде `amazonaws.com` проверяем, но в списки не кладём: на них живут тысячи чужих сайтов.
 
-Повторить у себя: `go build ./cmd/proba && ./proba -in vhod/dobavit.txt -out doma.jsonl`, сводку делает `svod.py`. Данные за ночь лежат в [data/vse.csv](data/vse.csv), числа по дням в [data/istoriya.csv](data/istoriya.csv).
+Повторить у себя: `go build ./cmd/proba && ./proba -in vhod/dobavit.txt -out doma.jsonl`, сводку делает `svod.py`. Рядом лежит `cmd/privet`: какие приветствия TLS фильтр глушит на пять минут. Данные за ночь лежат в [data/vse.csv](data/vse.csv), числа по дням в [data/istoriya.csv](data/istoriya.csv).
 
 ## Кто это делает
 
